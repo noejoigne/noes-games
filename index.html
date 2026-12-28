@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Noé&#x27;s games | Applis Android gratuites et sans pub</title>
+<meta name="description" content="Un morpion, des cartes de révision et un convertisseur de devises pour Android. Gratuits et sans publicité, par Noé Joigne.">
+<link rel="canonical" href="https://noejoigne.github.io/noes-games/">
+<link rel="icon" href="images/icone.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Noé's games">
+<meta property="og:description" content="Un morpion, des cartes de révision et un convertisseur de devises pour Android. Gratuits et sans publicité, par Noé Joigne.">
+<meta property="og:url" content="https://noejoigne.github.io/noes-games/">
+<meta property="og:image" content="https://noejoigne.github.io/noes-games/images/partage.png">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+
+<div id="home">
+<header class="hero" id="accueil">
+<svg class="o" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="36"/></svg>
+<svg class="x" viewBox="0 0 100 100" aria-hidden="true"><path d="M18 18 82 82M82 18 18 82"/></svg>
+<div class="in">
+<nav aria-label="Principale"><a class="logo" href="#accueil">Noé's games</a><button id="menu" aria-expanded="false" aria-controls="links">Menu</button><div id="links"><a href="#tic-tac-toe">Tic Tac Toe</a><a href="#flashcard-learner">Flashcard Learner</a><a href="#convertisseur">Convertisseur</a><a href="#contact">Contact</a></div></nav>
+<div class="two">
+<div class="txt"><h1>Des applis Android simples, gratuites et sans pub</h1>
+<p class="p">Un morpion, des cartes de révision et un convertisseur de devises, développés par Noé Joigne.</p>
+<a class="btn" href="#applis">Découvrir les applis</a></div>
+<div class="game">
+<div class="modes" id="modes" role="group" aria-label="Mode de jeu"><button id="m-easy" data-m="easy">IA facile</button><button id="m-hard" data-m="hard">IA difficile</button><button id="m-duo" data-m="duo">2 joueurs</button></div>
+<div id="board" role="group" aria-label="Grille de morpion"></div>
+<div class="bar"><span id="status" aria-live="polite">À vous de jouer</span><button id="again">Rejouer</button></div>
+</div>
+</div></div>
+</header>
+
+<main id="applis">
+<section class="ttt" id="tic-tac-toe"><div class="in">
+<p class="big">10 000+</p><p class="cap">téléchargements de Tic Tac Toe. Merci pour votre confiance et votre soutien !</p>
+<div class="two"><div class="txt"><h2>Tic Tac Toe</h2><p>Le morpion classique, à jouer seul contre l'ordinateur ou à deux sur le même téléphone.</p>
+<a class="btn w" href="https://play.google.com/store/apps/details?id=com.noejoigne.tictactoe"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 0 15 8 2 16z"/></svg>Télécharger sur Google Play</a>
+<a href="confidentialite/tic-tac-toe/">Politique de confidentialité</a></div>
+<ul class="facts"><li><b>Seul ou à deux</b>IA facile, IA difficile ou partie entre amis</li><li><b>Trois tailles de grille</b>La classique, plus du 6×6 et du 9×9</li><li><b>Gratuit et sans publicité</b>Accessible dès 3 ans</li></ul></div>
+</div></section>
+
+<section class="fl" id="flashcard-learner"><div class="in two">
+<div class="deck"><div class="row"><span>Anglais - Couleurs</span><span id="count"></span></div><div class="track"><i id="prog"></i></div>
+<button id="card"><span id="flip"><span class="face"><span id="fr"></span><small>Toucher pour retourner</small></span><span class="face back"><span id="en" lang="en"></span><small>Vous le saviez ?</small></span></span></button>
+<div class="ans"><button id="no">À revoir</button><button id="yes">Je savais</button></div></div>
+<div class="txt"><img class="ico" alt="" src="images/flashcard-learner.webp" width="80" height="80"><h2>Flashcard Learner</h2>
+<p>Révisez efficacement et retenez vos cours grâce aux cartes mémoire interactives.</p>
+<p>Créez autant de paquets et de cartes que vous voulez. Les cartes que vous ne maîtrisez pas encore reviennent, et la progression s'affiche paquet par paquet. Tout fonctionne hors ligne.</p>
+<a class="btn w" href="https://play.google.com/store/apps/details?id=com.noejoigne.flashcardlearner"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 0 15 8 2 16z"/></svg>Télécharger sur Google Play</a>
+<a href="confidentialite/flashcard-learner/">Politique de confidentialité</a></div>
+</div></section>
+
+<section class="cv" id="convertisseur"><div class="in two">
+<div class="txt"><img class="ico" alt="" src="images/convertisseur.webp" width="80" height="80"><h2>Convertisseur de Devises</h2>
+<p>Votre compagnon financier mondial. Saisissez un montant, choisissez deux devises, l'appli fait le calcul avec les taux de change en temps réel.</p>
+<a class="btn w" href="https://play.google.com/store/apps/details?id=com.noejoigne.currencyconverter"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 0 15 8 2 16z"/></svg>Télécharger sur Google Play</a>
+<a href="confidentialite/convertisseur/">Politique de confidentialité</a><a href="conditions/convertisseur/">Conditions d'utilisation</a></div>
+<div class="conv"><label for="amt">Vous avez</label><div class="fld"><input id="amt" inputmode="decimal" value="50" maxlength="12" autocomplete="off"><select id="from" aria-label="Devise de départ"></select></div>
+<button id="swap" aria-label="Inverser les devises"><svg viewBox="0 0 24 24"><path d="M8 4v16M4 16l4 4 4-4M16 20V4M12 8l4-4 4 4"/></svg></button>
+<label for="to">Vous obtenez</label><div class="fld"><output id="res" for="amt from to"></output><select id="to" aria-label="Devise d'arrivée"></select></div>
+<p class="fine" id="rate"></p></div>
+</div></section>
+</main>
+
+<section class="priv"><div class="in"><div class="top"><h2>Vos données restent les vôtres</h2><p>Aucune des trois applis ne stocke de données personnelles en ligne ni n'en revend. Voici ce que fait chacune.</p></div>
+<div class="cols"><div><h3>Tic Tac Toe</h3><p>La partie et les scores servent seulement à jouer. Un identifiant de notification sert à vous envoyer les messages de l'appli.</p><a href="confidentialite/tic-tac-toe/">Lire la politique</a></div>
+<div><h3>Flashcard Learner</h3><p>Vos paquets, vos cartes et votre progression ne quittent jamais votre téléphone.</p><a href="confidentialite/flashcard-learner/">Lire la politique</a></div>
+<div><h3>Convertisseur de Devises</h3><p>Le montant et les devises servent seulement au calcul.</p><a href="confidentialite/convertisseur/">Lire la politique</a></div></div></div></section>
+</div>
+
+<footer id="contact"><div class="in"><div class="txt"><h2>Une question, une idée ?</h2><p>Écrivez-nous pour signaler un problème, proposer une amélioration ou être prévenu des nouvelles versions.</p>
+<div class="mail"><a href="mailto:help.noes.games@gmail.com">help.noes.games@gmail.com</a><button id="copy">Copier l'adresse</button></div></div>
+<div class="end"><span>Noé's games, par Noé Joigne</span><a href="confidentialite/tic-tac-toe/">Confidentialité Tic Tac Toe</a><a href="confidentialite/flashcard-learner/">Confidentialité Flashcard Learner</a><a href="confidentialite/convertisseur/">Confidentialité Convertisseur</a><a href="conditions/convertisseur/">Conditions Convertisseur</a></div></div></footer>
+
+<script src="site.js"></script>
+<script src="demos.js"></script>
+</body>
+</html>
