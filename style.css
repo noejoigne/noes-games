@@ -14,7 +14,7 @@ a{color:inherit;text-underline-offset:4px}
 .btn,button,select,input{font:500 16px/1.2 Rubik,Arial,sans-serif}
 .btn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:12px 22px;border-radius:12px;background:#0c0d10;color:#fff;text-decoration:none}
 .btn:hover{background:#2b2e36}.btn.w{background:#fff;color:#0c0d10}.btn.w:hover{background:#e6e8ee}
-.btn svg{width:16px;height:16px;fill:currentColor}
+.btn svg{width:28px;height:28px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}.btn small{display:block;font-size:13px;font-weight:400;margin-bottom:2px}
 button{cursor:pointer;min-height:44px;border:0;border-radius:10px;color:inherit}
 :focus-visible{outline:3px solid #ffd84a;outline-offset:3px}
 .fine{font-size:14px}
