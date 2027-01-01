@@ -1,0 +1,83 @@
+/* Summit Tycoon : accueil et page du jeu */
+:root{--sky:#12a5ea;--deep:#12283f;--sun:#ffc233}
+.snow{background:var(--sky);color:#0c0d10;position:relative}
+.snow .in{padding-top:22px;padding-bottom:clamp(40px,5vw,64px)}
+.snow h1{font-size:clamp(44px,5.5vw,84px);line-height:.95;letter-spacing:-.04em;max-width:none}
+.duo{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:end}
+.duo .txt{font-size:18px}
+.id{display:flex;align-items:center;gap:14px;font-weight:700;font-size:20px;margin-bottom:20px}
+.id img{width:60px;height:60px;border-radius:15px;display:block}
+.acts{display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center}
+.soon{font-weight:500}
+.view{position:relative;background:#b9cfe4;height:clamp(380px,50vw,760px);overflow:hidden}
+.view img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .6s}
+.view.ete .hi,.view:not(.ete) .et{opacity:0}
+.sea{position:absolute;left:50%;bottom:28px;transform:translateX(-50%);display:grid;grid-template-columns:1fr 1fr;background:#0c0d10;border-radius:14px;padding:4px;width:min(300px,calc(100% - 32px))}
+.sea button{background:none;color:#fff;min-height:48px}.sea [aria-pressed=true]{background:var(--sun);color:#0c0d10}
+.strip{background:var(--deep);color:#fff}
+.strip ul{list-style:none;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,4vw,56px)}
+.strip .in{padding-block:clamp(32px,4vw,48px)}
+.strip b{display:block;font-size:22px;font-weight:700;line-height:1.25;margin-bottom:4px}
+.ttt #board{box-shadow:0 14px 0 #98131b}.ttt .facts{width:100%}
+.priv .cols{grid-template-columns:repeat(4,minmax(0,1fr))}.priv .cols div{padding-inline:20px}
+/* page du jeu */
+.half{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.half .pic{min-height:clamp(320px,42vw,620px);background-size:cover;background-position:center}
+.half .say{display:grid;align-content:center;gap:20px;padding:clamp(40px,6vw,88px) max(5vw,16px)}
+.half .say p{max-width:44ch}
+.half .say ul{padding-left:20px;display:grid;gap:10px;max-width:46ch}
+.deep{background:var(--deep);color:#fff}
+.time{list-style:none;padding:0;margin:clamp(28px,4vw,48px) 0 0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0}
+.time li{border-top:4px solid var(--sun);padding:18px 18px 26px 0;position:relative}
+.time b{display:block;font-weight:900;font-size:clamp(28px,3vw,40px);letter-spacing:-.03em;line-height:1.1;margin-bottom:6px}
+.chap{list-style:none;padding:0;margin:clamp(28px,4vw,44px) 0 0;border-top:4px solid var(--line)}
+.chap li{display:grid;grid-template-columns:minmax(110px,1fr) minmax(0,3fr);align-items:baseline;padding:16px 0;border-bottom:4px solid var(--line)}
+.chap b{font-size:clamp(22px,2.6vw,32px);font-weight:700;line-height:1.15}.chap span{font-weight:500;font-size:18px}
+.end2 .in{display:grid;gap:20px;justify-items:start}
+@media(max-width:900px){.priv .cols{grid-template-columns:repeat(2,minmax(0,1fr))}.priv .cols div:nth-child(odd){border-left:0;padding-left:0}.priv .cols div:nth-child(n+3){border-top:4px solid var(--line)}.time{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.snow .in{padding-top:12px}.snow h1{font-size:46px}.duo,.half,.strip ul{grid-template-columns:minmax(0,1fr)}.half .say{order:-1}.half .pic{min-height:280px}.time{grid-template-columns:minmax(0,1fr)}.view{height:340px}.sea{bottom:18px}.priv .cols{grid-template-columns:minmax(0,1fr)}.priv .cols div{padding-inline:0}.priv .cols div+div{border-top:4px solid var(--line)}.chap li{grid-template-columns:minmax(0,1fr);gap:2px}.id{margin-bottom:14px}}
+.priv .cols div:first-child{padding-left:0}
+.snow nav{margin-bottom:clamp(24px,3vw,40px)}
+@media(min-width:641px){.half .say:first-child{padding-left:calc(max(0px,(100vw - 1240px)/2) + max(5vw,16px))}.half .say:last-child{padding-right:calc(max(0px,(100vw - 1240px)/2) + max(5vw,16px))}}
+/* Tic Tac Toe : présentation, jeu, points forts, puis le nombre de téléchargements */
+.ttt .two{grid-template:"txt game" auto "facts game" 1fr/minmax(0,1fr) minmax(0,1fr);row-gap:28px}
+.ttt .txt{grid-area:txt}.ttt .game{grid-area:game}.ttt .facts{grid-area:facts;align-self:start}
+.merci{margin-top:clamp(40px,5vw,72px)}.merci .cap{margin-bottom:0}
+@media(max-width:640px){.ttt .two{grid-template:"txt" auto "game" auto "facts" auto/minmax(0,1fr)}}
+.view picture{display:contents}
+@media(max-width:640px){footer .end a{display:none}}
+@media(max-width:640px){.view img{object-position:88% 50%}}
+@media(max-width:640px){.view{height:440px}.view img{object-position:60% 50%}}
+/* Couleurs : chaque appli suit son logo.
+   Summit Tycoon : bleu du ciel, bleu nuit, neige, et le jaune de la cabine pour ce qui se touche. */
+:root{--sky:#1457b5;--snow:#eaf2fa}
+.snow{color:#fff}.snow #links.open{box-shadow:0 0 0 5px var(--sky)}
+.snow #menu,.snow .sea{background:var(--deep)}
+.id img{border:3px solid #fff;width:64px;height:64px;border-radius:17px}
+.snow .btn,.end2 .btn{background:var(--sun);color:var(--deep)}.snow .btn:hover,.end2 .btn:hover{background:#ffd056}
+.jeu .say{background:var(--snow);color:var(--deep)}
+.jeu .chap,.jeu .chap li{border-color:var(--deep)}
+.jeu main>section:not(.deep):not(.end2){color:var(--deep);background:#fff}
+.jeu .end2{background:var(--sky);color:#fff}
+.jeu footer{background:var(--deep)}.jeu .end{border-color:#3a5068}
+/* Tic Tac Toe : le bleu du rond, puis le rouge de la croix */
+.ttt{background:var(--blue);color:#0c0d10}.ttt #board{box-shadow:0 14px 0 #0878b0}
+.ttt .btn.w{background:#0c0d10;color:#fff}.ttt .btn.w:hover{background:#2b2e36}
+.ttt .facts{border-color:#0c0d10}.ttt .facts li{border-color:#0c0d1059}
+.merci{background:var(--red);color:#fff;margin:0}.merci .in{padding-block:clamp(36px,5vw,64px)}
+/* Téléchargements : une ligne de conclusion, dans le bloc de Tic Tac Toe */
+.merci{background:none;color:inherit;margin-top:clamp(32px,4vw,52px);border-top:2px solid #0c0d10;padding-top:22px;display:flex;align-items:center;gap:8px 28px}
+.merci .big{font-size:clamp(56px,6vw,80px)}.merci .cap{margin:0;font-size:20px;max-width:34ch;line-height:1.35}
+@media(max-width:640px){.merci{flex-direction:column;align-items:flex-start}.ttt .facts li:last-child{border-bottom:0}.ttt .facts{margin-bottom:-28px}main section .txt>a:not(.btn){display:none}}
+@media(min-width:641px){.game,.conv{justify-self:end}.deck{justify-self:start}}
+.soon{flex-basis:100%}.end{column-gap:20px;font-size:14px}.end span{flex-basis:100%}
+.priv .cols{border-block-width:2px}.priv .cols div{border-left-width:2px}
+:focus-visible{outline:3px solid #0c0d10;outline-offset:0;box-shadow:0 0 0 6px #ffd84a}
+/* Page du jeu */
+.jeu .chap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 clamp(20px,4vw,56px);border:0}
+.jeu .chap li{display:block;border:0;border-top:2px solid var(--deep);padding:16px 0 28px}.jeu .chap span{display:block;margin-bottom:4px}
+.cat{display:block;width:100%;border-radius:20px;margin-top:28px;aspect-ratio:2400/1080;object-fit:cover}
+.half .shot{background-position:100% 50%}
+@media(min-width:641px){.pres img{object-position:50% 40%}}
+@media(max-width:640px){.jeu .chap{grid-template-columns:repeat(2,minmax(0,1fr))}.jeu .chap li{padding-bottom:20px}.jeu .chap b{font-size:19px}.half .shot{min-height:0;aspect-ratio:1.2}.cat{aspect-ratio:1/1;object-position:3% 0;border-radius:14px}}
+@media(max-width:640px){.snow #links{background:var(--deep)}.snow #links a+a{border-color:#3a5068}}

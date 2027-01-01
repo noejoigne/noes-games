@@ -23,8 +23,8 @@ draw();ai();
 // Cartes
 const D=[['Rouge','Red'],['Bleu','Blue'],['Vert','Green'],['Blanc','White'],['Noir','Black'],['Jaune','Yellow'],['Orange','Orange'],['Rose','Pink'],['Violet','Purple']];
 let q=[7,1,2,3,5,6];
-const card=()=>{const done=D.length-q.length,c=D[q[0]];$('card').classList.remove('on');
-$('fr').textContent=c?c[0]:'Bravo !';$('en').textContent=c?c[1]:'Well done!';
+const card=()=>{const back=$("card").classList.contains("on");const done=D.length-q.length,c=D[q[0]];$('card').classList.remove('on');
+$("fr").textContent=c?c[0]:"Bravo !";setTimeout(()=>{$("en").textContent=c?c[1]:"Well done!"},back?230:0);
 $('count').textContent=`${done} / ${D.length} maîtrisées`;$('prog').style.width=done/D.length*100+'%';
 $('no').hidden=!c;$('yes').textContent=c?'Je savais':'Recommencer';$('yes').style.gridColumn=c?'':'1/-1';lab()};
 const lab=()=>{const on=$('card').classList.contains('on');$('card').setAttribute('aria-label',(on?$('en'):$('fr')).textContent+', retourner la carte')};
